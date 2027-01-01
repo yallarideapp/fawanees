@@ -1,11 +1,11 @@
 // The helper behind the shop when it is an app on a phone. Everything is asked from the network
 // first, so a new price or a new version is seen at once; what was kept answers only when there is no
 // connection. It never touches /api/ (prices, orders, accounts) or the admin panel, which has its own.
-const FILES = 'fawanees-shop-9b09dabeee';
+const FILES = 'fawanees-shop-1e48bbdea8';
 const PHOTOS = 'fawanees-photos';
 const MOST_PHOTOS = 160;
 const HOME = new URL('./', self.location).href;
-const PAGE = ['app.js?v=9b09dabeee', 'styles.css?v=9b09dabeee', 'boot.js?v=9b09dabeee', 'assets/brand/logo.svg', 'assets/brand/name.svg', 'assets/brand/name-light.svg', 'assets/brand/logo-light.svg', 'assets/brand/favicon.svg'];
+const PAGE = ['app.js?v=1e48bbdea8', 'styles.css?v=1e48bbdea8', 'boot.js?v=1e48bbdea8', 'assets/brand/logo.svg', 'assets/brand/name.svg', 'assets/brand/name-light.svg', 'assets/brand/logo-light.svg', 'assets/brand/favicon.svg'];
 
 self.addEventListener('install', (event) => event.waitUntil((async () => {
   await (await caches.open(FILES)).addAll([new Request(HOME, { cache: 'reload' }), ...PAGE]);

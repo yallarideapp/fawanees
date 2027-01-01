@@ -506,12 +506,15 @@ h2{font-size:clamp(26px,2.7vw,42px)}
 .pager a.key:not(.is-on):hover::before{background:var(--tint-2);opacity:1;transform:none}
 
 /* the opening */
-.opening{background:var(--deep);display:grid;justify-items:center;align-items:start;overflow:hidden;transition:opacity .45s ease-in,background .5s}
-.op-hang{position:relative;display:grid;justify-items:center;transform-origin:50% 0;animation:arrive 1.7s both}
-.op-cord{width:3px;height:34vh;background:#7fb5aa}
-.op-hang img{position:relative;width:min(330px,70vw);height:auto;margin-block-start:-6px}
-.op-hang::after{content:'';position:absolute;z-index:-1;left:50%;top:calc(34vh + 60px);width:640px;height:640px;margin:-320px 0 0 -320px;border-radius:50%;background:radial-gradient(circle,#ffd24a66,#ffd24a00 66%);opacity:0;animation:lit .5s 1.15s both}
-@keyframes arrive{0%{transform:rotate(-52deg)}26%{transform:rotate(19deg)}50%{transform:rotate(-10deg)}72%{transform:rotate(4.5deg)}88%{transform:rotate(-1.5deg)}100%{transform:none}}
+.opening{background:#072a27;display:grid;justify-items:center;align-content:center;row-gap:min(30px,4vh);overflow:hidden;transition:opacity .45s ease-in}
+.op-hang{position:relative;transform-origin:50% -46vh;animation:arrive 1.7s both}
+.op-cord{position:absolute;left:calc(50% - 1.5px);bottom:calc(100% - 3px);width:3px;height:70vh;background:#d9ab4e}
+.op-lamp{position:relative;display:block;width:auto;height:min(230px,31vh)}
+.op-light{opacity:0;animation:lit .45s 1.15s both}
+.op-hang::before{content:'';position:absolute;left:50%;top:56%;width:min(760px,150vw);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle closest-side,#ffd24a73,#ffd24a2b 42%,#ffd24a00);opacity:0;animation:lit .5s 1.15s both}
+.op-name{position:relative;width:min(380px,80vw,80vh);height:auto;animation:read 1.6s both}
+@keyframes read{0%,8%{opacity:0}34%,70%{opacity:.5}100%{opacity:1}}
+@keyframes arrive{0%{transform:rotate(-38deg)}26%{transform:rotate(16deg)}50%{transform:rotate(-8deg)}72%{transform:rotate(3.5deg)}88%{transform:rotate(-1.2deg)}100%{transform:none}}
 @keyframes lit{to{opacity:1}}
 .is-leaving.opening{opacity:0}
 
@@ -651,4 +654,4 @@ li:nth-child(3n+2) .m-cord{height:54px}li:nth-child(3n) .m-cord{height:34px}
   .rail ul{grid-auto-columns:minmax(0,1fr)}
   .lines-two{grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
 }
-@media(prefers-reduced-motion:reduce){.op-hang,.op-hang::after,.toast-in,.is-taking,.far,.hung.is-still{animation:none}.op-hang::after{opacity:1}}
+@media(prefers-reduced-motion:reduce){.toast-in,.is-taking,.far,.hung.is-still,.op-hang,.op-hang::before,.op-light,.op-name{animation:none}.op-hang::before,.op-light{opacity:1}}
