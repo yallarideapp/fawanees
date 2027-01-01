@@ -1,0 +1,73 @@
+{
+  "name": "فوانيس",
+  "short_name": "فوانيس",
+  "description": "فوانيس للإكسسوارات المنزلية في إربد، شارع الشهيد وصفي التل: فوانيس وزينة رمضان وأكواب وفناجين وديكور وأدوات مطبخ وتنظيم، بأسعار تبدأ من 20 قرشاً.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d90077",
+  "theme_color": "#d90077",
+  "categories": [
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "assets/brand/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "العروض",
+      "url": "./#/offers",
+      "icons": [
+        {
+          "src": "assets/brand/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "المنتجات",
+      "url": "./#/shop",
+      "icons": [
+        {
+          "src": "assets/brand/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "السلة",
+      "url": "./#/bag",
+      "icons": [
+        {
+          "src": "assets/brand/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ]
+}
